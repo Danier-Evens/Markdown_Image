@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" pages="2">
   <diagram name="第 1 页" id="rSITWLfSeUWYuQN2Bznp">
-    <mxGraphModel dx="35540" dy="14908" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="4681" pageHeight="3300" math="0" shadow="0">
+    <mxGraphModel dx="36200" dy="15353" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="4681" pageHeight="3300" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -10403,7 +10403,7 @@
         <mxCell id="wlIXH94sqNUsOUKoeSA4-5" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="实时资源来源" vertex="1">
           <mxGeometry height="26" width="90" x="-18450.5" y="21834.51" as="geometry" />
         </mxCell>
-        <mxCell id="wlIXH94sqNUsOUKoeSA4-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="全托管应用组" vertex="1">
+        <mxCell id="wlIXH94sqNUsOUKoeSA4-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="全托管应用组&lt;div&gt;(资源组)&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="100" x="-18659.5" y="21900.01" as="geometry" />
         </mxCell>
         <mxCell id="wlIXH94sqNUsOUKoeSA4-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="绑定应用组" vertex="1">
@@ -11182,7 +11182,7 @@
         <mxCell id="RFS-QfK69qg3QvAto1pz-146" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="实时资源申请" vertex="1">
           <mxGeometry height="26" width="90" x="-16899.5" y="19712" as="geometry" />
         </mxCell>
-        <mxCell id="RFS-QfK69qg3QvAto1pz-147" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="项目全托管应用组" vertex="1">
+        <mxCell id="RFS-QfK69qg3QvAto1pz-147" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="项目全托管应用组&lt;div&gt;(资源组)&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="100" x="-17102.5" y="19802.01" as="geometry" />
         </mxCell>
         <mxCell id="RFS-QfK69qg3QvAto1pz-148" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="应用组" vertex="1">
