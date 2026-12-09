@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" pages="2">
   <diagram name="第 1 页" id="rSITWLfSeUWYuQN2Bznp">
-    <mxGraphModel dx="36200" dy="15353" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="4681" pageHeight="3300" math="0" shadow="0">
+    <mxGraphModel dx="36038" dy="14979" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="4681" pageHeight="3300" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -10410,7 +10410,7 @@
           <mxGeometry height="40" width="100" x="-18253.5" y="21900.01" as="geometry" />
         </mxCell>
         <mxCell id="wlIXH94sqNUsOUKoeSA4-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="实时同步" vertex="1">
-          <mxGeometry height="26" width="100" x="-18479.5" y="21985.01" as="geometry" />
+          <mxGeometry height="26" width="100" x="-18717" y="21990.01" as="geometry" />
         </mxCell>
         <mxCell id="wlIXH94sqNUsOUKoeSA4-9" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;font face=&quot;默认字体&quot;&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;DB&lt;/span&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="65" width="110" x="-18816" y="21887.51" as="geometry" />
@@ -10675,16 +10675,16 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="wlIXH94sqNUsOUKoeSA4-77" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="实时补录" vertex="1">
-          <mxGeometry height="26" width="100" x="-18479.5" y="22030.01" as="geometry" />
+          <mxGeometry height="26" width="100" x="-18717" y="22028.5" as="geometry" />
         </mxCell>
         <mxCell id="wlIXH94sqNUsOUKoeSA4-78" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="实时计算" vertex="1">
-          <mxGeometry height="26" width="100" x="-18724.5" y="22009.01" as="geometry" />
+          <mxGeometry height="26" width="100" x="-18482" y="22016.01" as="geometry" />
         </mxCell>
         <mxCell id="wlIXH94sqNUsOUKoeSA4-79" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="按配额申请" vertex="1">
-          <mxGeometry height="26" width="72" x="-18827.5" y="22010.01" as="geometry" />
+          <mxGeometry height="26" width="72" x="-18594.5" y="22014.5" as="geometry" />
         </mxCell>
         <mxCell id="wlIXH94sqNUsOUKoeSA4-80" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="按量申请" vertex="1">
-          <mxGeometry height="26" width="72" x="-18588.5" y="22009.01" as="geometry" />
+          <mxGeometry height="26" width="72" x="-18826" y="22011.01" as="geometry" />
         </mxCell>
         <mxCell id="wlIXH94sqNUsOUKoeSA4-81" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;" value="" vertex="1">
           <mxGeometry height="46" width="20" x="-18508.5" y="22001.01" as="geometry" />
@@ -10723,7 +10723,7 @@
         <mxCell id="wlIXH94sqNUsOUKoeSA4-87" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="提交任务&lt;div&gt;1.OC集群ID、应用组、资源需求量&lt;/div&gt;&lt;div&gt;2.文件、函数、库表元数据&lt;/div&gt;&lt;div&gt;3. ....&lt;/div&gt;" vertex="1">
           <mxGeometry height="70" width="202" x="-17853.5" y="21598.01" as="geometry" />
         </mxCell>
-        <mxCell id="wlIXH94sqNUsOUKoeSA4-88" edge="1" parent="1" source="wlIXH94sqNUsOUKoeSA4-78" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+        <mxCell id="wlIXH94sqNUsOUKoeSA4-88" edge="1" parent="1" source="wlIXH94sqNUsOUKoeSA4-79" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points" />
             <mxPoint x="-18542" y="22045" as="sourcePoint" />
@@ -11328,7 +11328,7 @@
         <mxCell id="RFS-QfK69qg3QvAto1pz-296" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;" value="" vertex="1">
           <mxGeometry height="82.49" width="227.5" x="-17918.75" y="19909.51" as="geometry" />
         </mxCell>
-        <mxCell id="RFS-QfK69qg3QvAto1pz-297" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;fontSize=6;" value="离线计算&lt;div&gt;&lt;span&gt;(支持yarn k8s)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="RFS-QfK69qg3QvAto1pz-297" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;fontSize=8;" value="离线计算&lt;div&gt;&lt;span&gt;(支持yarn k8s)&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="17.49" width="100" x="-17802" y="19927.51" as="geometry" />
         </mxCell>
         <mxCell id="RFS-QfK69qg3QvAto1pz-298" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="按配额申请" vertex="1">
@@ -14917,7 +14917,7 @@
         <mxCell id="bm3_BA9sw4GCKy3rR5Rx-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4.2权限列表" vertex="1">
           <mxGeometry height="30" width="98" x="-32214" y="-13069.76" as="geometry" />
         </mxCell>
-        <mxCell id="T-rGNey_ZgBPODIohO1D-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;fontSize=6;" value="Ray&lt;br&gt;&lt;div&gt;&lt;span&gt;(支持k8s)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="T-rGNey_ZgBPODIohO1D-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;fontSize=8;fontStyle=1" value="Ray&lt;br&gt;&lt;div&gt;&lt;span&gt;(支持k8s)&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="17.49" width="100" x="-17802" y="19962" as="geometry" />
         </mxCell>
       </root>
