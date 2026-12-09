@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" pages="2">
   <diagram name="第 1 页" id="rSITWLfSeUWYuQN2Bznp">
-    <mxGraphModel dx="35424" dy="14830" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="4681" pageHeight="3300" math="0" shadow="0">
+    <mxGraphModel dx="35540" dy="14908" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="4681" pageHeight="3300" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -11185,7 +11185,7 @@
         <mxCell id="RFS-QfK69qg3QvAto1pz-147" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="项目全托管应用组" vertex="1">
           <mxGeometry height="40" width="100" x="-17102.5" y="19802.01" as="geometry" />
         </mxCell>
-        <mxCell id="RFS-QfK69qg3QvAto1pz-148" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="绑定应用组" vertex="1">
+        <mxCell id="RFS-QfK69qg3QvAto1pz-148" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="应用组" vertex="1">
           <mxGeometry height="40" width="100" x="-16696.5" y="19802.01" as="geometry" />
         </mxCell>
         <mxCell id="RFS-QfK69qg3QvAto1pz-149" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="实时同步&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;(支持k8s)&lt;/font&gt;&lt;/div&gt;" vertex="1">
@@ -11304,13 +11304,13 @@
         <mxCell id="RFS-QfK69qg3QvAto1pz-274" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;textDirection=rtl;direction=south;" value="" vertex="1">
           <mxGeometry height="47.67" width="233.5" x="-17908.5" y="19742.51" as="geometry" />
         </mxCell>
-        <mxCell id="RFS-QfK69qg3QvAto1pz-275" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="离线资源申请" vertex="1">
-          <mxGeometry height="26" width="90" x="-17751" y="19712" as="geometry" />
+        <mxCell id="RFS-QfK69qg3QvAto1pz-275" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="离线 or Ray资源申请" vertex="1">
+          <mxGeometry height="26" width="129" x="-17770" y="19712" as="geometry" />
         </mxCell>
         <mxCell id="RFS-QfK69qg3QvAto1pz-276" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="项目资源组" vertex="1">
           <mxGeometry height="40" width="100" x="-17943.5" y="19802.01" as="geometry" />
         </mxCell>
-        <mxCell id="RFS-QfK69qg3QvAto1pz-277" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="绑定应用组" vertex="1">
+        <mxCell id="RFS-QfK69qg3QvAto1pz-277" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="应用组" vertex="1">
           <mxGeometry height="40" width="100" x="-17729" y="19802.01" as="geometry" />
         </mxCell>
         <mxCell id="RFS-QfK69qg3QvAto1pz-293" edge="1" parent="1" source="RFS-QfK69qg3QvAto1pz-276" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="RFS-QfK69qg3QvAto1pz-296" value="">
@@ -11328,8 +11328,8 @@
         <mxCell id="RFS-QfK69qg3QvAto1pz-296" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;" value="" vertex="1">
           <mxGeometry height="82.49" width="227.5" x="-17918.75" y="19909.51" as="geometry" />
         </mxCell>
-        <mxCell id="RFS-QfK69qg3QvAto1pz-297" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="离线计算&lt;div&gt;&lt;span style=&quot;font-size: 8px;&quot;&gt;(支持yarn)&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="33.51" width="100" x="-17800.75" y="19934" as="geometry" />
+        <mxCell id="RFS-QfK69qg3QvAto1pz-297" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;fontSize=6;" value="离线计算&lt;div&gt;&lt;span&gt;(支持yarn k8s)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="17.49" width="100" x="-17802" y="19927.51" as="geometry" />
         </mxCell>
         <mxCell id="RFS-QfK69qg3QvAto1pz-298" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;" value="按配额申请" vertex="1">
           <mxGeometry height="26" width="72" x="-17903.75" y="19938.51" as="geometry" />
@@ -11358,7 +11358,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="RFS-QfK69qg3QvAto1pz-306" connectable="0" parent="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;font-size: 10px;&quot;&gt;资源申请\调配api&lt;/span&gt;&lt;div style=&quot;font-size: 10px;&quot;&gt;(yarn类型资源)&lt;/div&gt;" vertex="1">
+        <mxCell id="RFS-QfK69qg3QvAto1pz-306" connectable="0" parent="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" value="&lt;span style=&quot;font-size: 10px;&quot;&gt;资源申请\调配api&lt;/span&gt;&lt;div style=&quot;font-size: 10px;&quot;&gt;(yarn or k8s类型资源)&lt;/div&gt;" vertex="1">
           <mxGeometry x="-17672.754180641947" y="20029.99717983621" as="geometry">
             <mxPoint x="-2" as="offset" />
           </mxGeometry>
@@ -14916,6 +14916,9 @@
         </mxCell>
         <mxCell id="bm3_BA9sw4GCKy3rR5Rx-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4.2权限列表" vertex="1">
           <mxGeometry height="30" width="98" x="-32214" y="-13069.76" as="geometry" />
+        </mxCell>
+        <mxCell id="T-rGNey_ZgBPODIohO1D-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=default;fontSize=6;" value="Ray&lt;br&gt;&lt;div&gt;&lt;span&gt;(支持k8s)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="17.49" width="100" x="-17802" y="19962" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
