@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" pages="2">
   <diagram name="第 1 页" id="rSITWLfSeUWYuQN2Bznp">
-    <mxGraphModel dx="36038" dy="14979" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="4681" pageHeight="3300" math="0" shadow="0">
+    <mxGraphModel dx="35881" dy="14890" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="4681" pageHeight="3300" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -10552,14 +10552,14 @@
         <mxCell id="wlIXH94sqNUsOUKoeSA4-43" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="Oceanus" vertex="1">
           <mxGeometry height="26" width="66" x="-18094.5" y="22263.51" as="geometry" />
         </mxCell>
-        <mxCell id="wlIXH94sqNUsOUKoeSA4-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;" value="&lt;span style=&quot;font-family: 默认字体; font-size: 10px;&quot;&gt;OC大项目&lt;/span&gt;" vertex="1">
+        <mxCell id="wlIXH94sqNUsOUKoeSA4-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;" value="&lt;span style=&quot;font-family: 默认字体; font-size: 10px;&quot;&gt;OC项目&lt;/span&gt;" vertex="1">
           <mxGeometry height="23" width="76" x="-18261.5" y="22399.01" as="geometry" />
         </mxCell>
         <mxCell id="wlIXH94sqNUsOUKoeSA4-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: 默认字体; font-size: 14px;&quot;&gt;OC集群管理&lt;/span&gt;" vertex="1">
           <mxGeometry height="194.5" width="26" x="-17923" y="22282.01" as="geometry" />
         </mxCell>
-        <mxCell id="wlIXH94sqNUsOUKoeSA4-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: 默认字体;&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;全托管应用组&lt;/font&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="21" width="86" x="-18148" y="22343.01" as="geometry" />
+        <mxCell id="wlIXH94sqNUsOUKoeSA4-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: 默认字体;&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;全托管应用组&lt;/font&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-family: 默认字体;&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;(资源组)&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="32.01" width="86" x="-18150" y="22347" as="geometry" />
         </mxCell>
         <mxCell id="wlIXH94sqNUsOUKoeSA4-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;" value="&lt;span style=&quot;font-family: 默认字体; font-size: 10px;&quot;&gt;实时计算队列&lt;/span&gt;" vertex="1">
           <mxGeometry height="22" width="73" x="-18037" y="22317.51" as="geometry" />
